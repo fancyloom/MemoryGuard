@@ -1,0 +1,14 @@
+bin/
+obj/
+dist/
+*.log
+*.user
+*.suo
+*.exe
+*.pdb
+*.zip
+.vs/
+.vscode/
+*.error.txt
+*.tmp
+*.json
